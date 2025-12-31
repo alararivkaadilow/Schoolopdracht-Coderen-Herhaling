@@ -17,3 +17,4 @@ C:\C# Project RONDE-2\Lussen - Coderen-en-decoderen\Prb.Loops.Encryption.Wpf\obj
 C:\C# Project RONDE-2\Lussen - Coderen-en-decoderen\Prb.Loops.Encryption.Wpf\obj\Debug\net8.0-windows\Prb.Loops.Encryption.Wpf.pdb
 C:\C# Project RONDE-2\Lussen - Coderen-en-decoderen\Prb.Loops.Encryption.Wpf\obj\Debug\net8.0-windows\Prb.Loops.Encryption.Wpf.genruntimeconfig.cache
 C:\C# Project RONDE-2\Lussen - Coderen-en-decoderen\Prb.Loops.Encryption.Wpf\obj\Debug\net8.0-windows\ref\Prb.Loops.Encryption.Wpf.dll
+C:\C# Project RONDE-2\Lussen - Coderen-en-decoderen\Prb.Loops.Encryption.Wpf\obj\Debug\net8.0-windows\Prb.Loops.Encryption.Wpf.sourcelink.json

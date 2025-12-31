@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Prb.Loops.Encryption.Wpf")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e9c015831797a17c4001a02ef60cbd3bad31cee1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Prb.Loops.Encryption.Wpf")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Prb.Loops.Encryption.Wpf")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
